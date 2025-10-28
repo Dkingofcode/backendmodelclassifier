@@ -1,0 +1,7 @@
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      769     761     761       3256  cons0     197609 03:20:28 /c/Program Files/nodejs/node
+      770       1     770      14892  cons1     197609 05:38:36 /usr/bin/bash
+     1077    1008    1077      30676  cons2     197609 12:37:43 /usr/bin/PS
+     1008       1    1008      27812  cons2     197609 12:37:30 /usr/bin/bash
+      761     713     761      17468  cons0     197609 03:20:28 /usr/bin/bash
+      713       1     713       9728  cons0     197609 03:20:16 /usr/bin/bash
